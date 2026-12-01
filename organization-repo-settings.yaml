@@ -49,8 +49,7 @@ config:
       required_conversation_resolution: false
   setup-management:
     default_branch_protection:
-      required_pull_request_reviews:
-        required_approving_review_count: 0
+      required_pull_request_reviews: null
       required_conversation_resolution: false
   ai-platform-monorepo:
     default_branch_protection:
