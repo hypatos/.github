@@ -56,6 +56,9 @@ config:
       required_pull_request_reviews:
         required_approving_review_count: 0
       required_conversation_resolution: false
+  infra-ext-monitoring:
+    default_branch_protection:
+      enforce_admins: false
   snyk_check:
     state: enabled
     mode: all
